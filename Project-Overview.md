@@ -21,9 +21,20 @@ The classification should be easily repeatable, and person independent.
 I.e training on one person should allow classification for another.
 ....
 
-4.) Web dashboard 
-....
+4.) Accuracy
+The prediction should be correct >80% of the time
 
 5.) Scalability:
 The set up of the project should allow for more sensors to be easily added or removed.
-i.e If initially training with one sensor on someones wrist,
+i.e If initially training with one sensor on someones wrist, adding another sensor on someones leg should improve the classification
+
+
+# Still to fill out...
+## System Overview (Hardware Architecture - block diagram of system, Top-level flow
+chart of software implementation (mote and PC).
+## Sensor Integration - What sensors are used? What type of data is required? How are
+the sensors integrated?
+## Wireless Network Communication or IoT protocols/Web dashboards - What is the
+network topology or IoT protocols used? What protocols are used and how? What is
+sort of data rate is required? Should also include a message protocol diagram.
+## Algorithms schemes used - e.g. Machine learning approaches
