@@ -1,6 +1,6 @@
 
 # Project Brief
-This project is to develop a sensor, (thingy:52) which can detect and classify the physical activity of a person.
+This project is to develop a sensor (thingy:52) which can detect and classify the physical activity of a person.
 The aim is to be able to distinguish between each of the activities e.g. running vs walking vs sitting vs push ups etc. 
 This will be viewable on a web dashboard (Tagoio) which will show which activity is currently being done, as well as show the category of movement over time.
 It will achieve classification using a ML method, namely K-Nearest Neighbours, which will require collection of training data before final demo.
