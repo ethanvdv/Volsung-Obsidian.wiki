@@ -11,4 +11,4 @@ I will be working on initialising and reading acceleration and gyroscope x, y, z
 
 <img src="https://github.com/ethanvdv/Volsung-Obsidian/assets/70505118/be619a99-8f76-4e56-83ea-8309f4b2fe46)" 
      width="400" 
-     height="500" />
+     height="400" />
