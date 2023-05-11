@@ -33,9 +33,17 @@ i.e If initially training with one sensor on someones wrist, adding another sens
 ## System Overview 
 (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
+
+
+![Untitled Diagram drawio(1)](https://github.com/ethanvdv/Volsung-Obsidian/assets/70505118/d50d500e-084a-4ff4-8616-14804d0ea35f)
+
+
 ## Sensor Integration
  - What sensors are used? What type of data is required? How are
 the sensors integrated?
+
+
+
 ## Wireless Network Communication or IoT protocols/Web dashboards
 What is the network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
