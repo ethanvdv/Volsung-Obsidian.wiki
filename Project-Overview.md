@@ -44,6 +44,18 @@ Accelerometer and gyroscope sensors are used. The accelerometer will detect the 
 
 
 # Wireless Network Communication or IoT protocols/Web dashboards
-The wireless connection used is BLE. BLE connection will have the Central (remote device) advertise itself using Bluetooth. The base node will find and attempt to connect to the remote device. Once connected the central will notice a connection and the base node will begin receiving packages containing accelerometer and gyroscope. The data rate is 20ms.
+The connection between the Mobile nodes and the base node will be done using BLE. Both mobile nodes will advertise their accelerometer and gyroscope data, and then the base node will filter for these devices and collect the data. This will then be processed using python and uploaded using MQTT to a TagoIO dashboard.
+
+## Packet Structure
+<html><body>
+<!--StartFragment-->
+
+1 | 2 | 3 | 4 | 5 | 6 | 7
+-- | -- | -- | -- | -- | -- | --
+Thingy:52 Node ID | X_accel | Y_accel | Z_accel | X_gyro | y_gyro | z_gyro
+
+<!--EndFragment-->
+</body>
+</html>
   
 # Algorithms schemes used - e.g. Machine learning approaches
