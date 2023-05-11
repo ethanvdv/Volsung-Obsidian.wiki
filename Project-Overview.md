@@ -26,11 +26,11 @@ The prediction should be correct >80% of the time
 
 5.) Scalability:
 The set up of the project should allow for more sensors to be easily added or removed.
-i.e If initially training with one sensor on someones wrist, adding another sensor on someones leg should improve the classification
+i.e If initially training with one sensor on someone's wrist, adding another sensor on someone's leg should improve the classification
 
 
 # Still to fill out...
-## System Overview 
+# System Overview 
 (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
 
@@ -38,9 +38,10 @@ chart of software implementation (mote and PC).
 ![Untitled Diagram drawio(1)](https://github.com/ethanvdv/Volsung-Obsidian/assets/70505118/d50d500e-084a-4ff4-8616-14804d0ea35f)
 
 
-## Sensor Integration
+# Sensor Integration
  - What sensors are used? What type of data is required? How are
 the sensors integrated?
+Accelerometer and gyroscope sensors are used. The accelerometer will detect the movement on the remote device (Thingy) and the gyroscope sensor will detect the angular velocity on the remote device. Both sensors will produce their x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer and a gyroscope, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. Etc, acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
 
 
 
