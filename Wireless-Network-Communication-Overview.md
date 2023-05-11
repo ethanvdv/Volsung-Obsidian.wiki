@@ -1,4 +1,6 @@
-The connection between the Mobile nodes and the base node will be done using BLE. Both mobile nodes will advertise their accelerometer and gyroscope data, and then the base node will filter for these devices and collect the data. This will then be processed using python and uploaded using MQTT to a TagoIO dashboard.
+The connection between the Mobile nodes and the base node will be done using BLE. Both mobile nodes will advertise their accelerometer and gyroscope data, and then the base node will filter for these devices and collect the data. This advertising data will be update at 30Hz (default for Zephyr). This should be quick enough for our uses as the user should not change activity at a rate faster than this.
+
+This will then be processed using python and uploaded using MQTT to a TagoIO dashboard.
 
 ## Packet Structure
 <html><body>
