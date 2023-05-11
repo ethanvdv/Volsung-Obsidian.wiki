@@ -42,4 +42,7 @@ chart of software implementation (mote and PC).
 Accelerometer and gyroscope sensors are used. The accelerometer will detect the movement on the remote device (Thingy) and the gyroscope sensor will detect the angular velocity on the remote device. Both sensors will produce their x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer and a gyroscope, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. I.e., acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
 
 
-# Algorithms schemes used - e.g. Machine learning approaches
+# Algorithms scheme
+The Machine Learning algorithm selected is k-Nearest Neighbours. This will be used for the classification of the movements. 
+
+KNN searches an existing dataset for the nearest k data points to the point we want to classify. This is perfect for our usage as data for each activity should be clustered together.
