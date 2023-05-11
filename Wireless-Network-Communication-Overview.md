@@ -15,7 +15,7 @@ Thingy:52 Node ID | X_accel | Y_accel | Z_accel | X_gyro | Y_gyro | Z_gyro
 </body>
 </html>
 
-# 
+# Message Protocol Diagram
 ![SmartSelect_20230511_230049_Samsung Notes](https://github.com/ethanvdv/Volsung-Obsidian/assets/70505118/895e68da-4871-48cd-b8a2-14638cc1118d)
 
   
