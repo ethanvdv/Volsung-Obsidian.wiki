@@ -1,6 +1,3 @@
-
-
-# Wireless Network Communication or IoT protocols/Web dashboards
 The connection between the Mobile nodes and the base node will be done using BLE. Both mobile nodes will advertise their accelerometer and gyroscope data, and then the base node will filter for these devices and collect the data. This will then be processed using python and uploaded using MQTT to a TagoIO dashboard.
 
 ## Packet Structure
