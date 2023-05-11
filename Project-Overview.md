@@ -39,11 +39,11 @@ chart of software implementation (mote and PC).
 
 
 # Sensor Integration
-Accelerometer and gyroscope sensors are used. The accelerometer will detect the movement on the remote device (Thingy) and the gyroscope sensor will detect the angular velocity on the remote device. Both sensors will produce their x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer and a gyroscope, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. Etc, acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
+Accelerometer and gyroscope sensors are used. The accelerometer will detect the movement on the remote device (Thingy) and the gyroscope sensor will detect the angular velocity on the remote device. Both sensors will produce their x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer and a gyroscope, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. I.e., acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
 
 
 
-## Wireless Network Communication or IoT protocols/Web dashboards
+# Wireless Network Communication or IoT protocols/Web dashboards
 What is the network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
-## Algorithms schemes used - e.g. Machine learning approaches
+# Algorithms schemes used - e.g. Machine learning approaches
