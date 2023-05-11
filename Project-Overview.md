@@ -44,6 +44,6 @@ Accelerometer and gyroscope sensors are used. The accelerometer will detect the 
 
 
 # Wireless Network Communication or IoT protocols/Web dashboards
-What is the network topology or IoT protocols used? What protocols are used and how? What is
-sort of data rate is required? Should also include a message protocol diagram.
+The wireless connection used is BLE. BLE connection will have the Central (remote device) advertise itself using Bluetooth. The base node will find and attempt to connect to the remote device. Once connected the central will notice a connection and the base node will begin receiving packages containing accelerometer and gyroscope. The data rate is 20ms.
+  
 # Algorithms schemes used - e.g. Machine learning approaches
