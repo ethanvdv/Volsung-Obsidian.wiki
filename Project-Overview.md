@@ -11,23 +11,20 @@ Then after a period of time testing will start. When testing,
 # Key Performance Indicators
 
 1.) Training Data:
-A large amount of training data (x,000 samples) should be collected for a successful project.
+A large amount of training data (10,000 samples) should be collected for a successful project.
 
 2.) Classification Time:
-The Classifier should get a good estimate within x time/amount of samples.
+The Classifier should get a good estimate within 5 seconds.
 
 3.) Repeatability:
 The classification should be easily repeatable, and person independent. 
 I.e training on one person should allow classification for another.
-....
 
 4.) Accuracy
 The prediction should be correct >80% of the time
 
-5.) Scalability:
-The set up of the project should allow for more sensors to be easily added or removed.
-i.e If initially training with one sensor on someone's wrist, adding another sensor on someone's leg should improve the classification
-
+5.) Dashboard:
+The dashboard should update in as close to real time as possible. 
 
 # Still to fill out...
 # System Overview 
