@@ -28,18 +28,16 @@ The prediction should be correct >80% of the time
 5.) Dashboard:
 The dashboard should update in as close to real time as possible. 
 
-# Still to fill out...
 # System Overview 
-(Hardware Architecture - block diagram of system)
-
+## Hardware Architecture Block Diagram
 
 ![Untitled Diagram drawio(1)](https://github.com/ethanvdv/Volsung-Obsidian/assets/70505118/d50d500e-084a-4ff4-8616-14804d0ea35f)
 
-(Top-level flow chart of software implementation (mote))
+## Top-level flow chart of software implementation (Mobile Node)
 
 ![Software_FlowChart_Mote](https://github.com/ethanvdv/Volsung-Obsidian/blob/main/CSSE4011_Top_Level_Software_Flowchart.png)
 
-(Top-level flow chart of software implementation (PC))
+## Top-level flow chart of software implementation (PC)
 
 ![Software_FlowChart_PC](https://github.com/ethanvdv/Volsung-Obsidian/blob/main/CSSE4011_Top_Level_Software_Flowchart_PC.png)
 
