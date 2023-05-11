@@ -52,7 +52,7 @@ The connection between the Mobile nodes and the base node will be done using BLE
 
 1 | 2 | 3 | 4 | 5 | 6 | 7
 -- | -- | -- | -- | -- | -- | --
-Thingy:52 Node ID | X_accel | Y_accel | Z_accel | X_gyro | y_gyro | z_gyro
+Thingy:52 Node ID | X_accel | Y_accel | Z_accel | X_gyro | Y_gyro | Z_gyro
 
 <!--EndFragment-->
 </body>
