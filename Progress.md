@@ -8,5 +8,13 @@ Also adapted existing python scripts to deal with the two Thingy52s.
 # 11/05
 Completed Project demo requirements including wiki and demonstratable work progress.
 
-# 17/06
+# 17/05
 Implemented Thingy52 gyroscope and accelerometer using IMU
+
+# 20/05
+Implemented BT Gatt characteristics with gyro + accel
+
+#22/05
+Realised that Gatt will probably be difficult with two devices so changing over to advertising data
+
+
