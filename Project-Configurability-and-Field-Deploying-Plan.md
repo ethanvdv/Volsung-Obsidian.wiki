@@ -1,7 +1,3 @@
-• Outline of steps taken to ensure that the project
-firmware and hardware can be (re) configured for
-additional features.
-
 # Configuration of Firmware and Hardware
 
 The firmware was created with additional devices in mind. Each Thingy is flashed with the same firmware, but given a unique name to make the process of data collection easier.
@@ -9,10 +5,6 @@ The firmware was created with additional devices in mind. Each Thingy is flashed
 As the BLE data is sent using advertising data, there is no need to manage multiple connections which would have complicated the onboarding process for adding on new devices.
 
 The training method is designed such that adding on new exercises is easy. Data can be appended onto an existing dataset, or separated into an individual dataset. TrainData.py prompts the user for an input to allow for any new exercises to be created. 
-
-
-• Outline of steps taken to ensure that the project can be
-deployed in the field by non-project members.
 
 # Deployment by Non-Project Members
 
