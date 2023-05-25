@@ -17,4 +17,9 @@ Implemented BT Gatt characteristics with gyro + accel
 #22/05
 Realised that Gatt will probably be difficult with two devices so changing over to advertising data
 
+#24/05
+Implemented advertising data setup. Gyro not needed.
+
+#25/05
+Changed KPI as more data points was causing less accurate results
 
