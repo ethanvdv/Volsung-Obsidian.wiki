@@ -42,7 +42,7 @@ The dashboard should update in as close to real time as possible.
 ![Software_FlowChart_PC](https://github.com/ethanvdv/Volsung-Obsidian/blob/main/CSSE4011_Top_Level_Software_Flowchart_PC.png)
 
 # Sensor Integration
-Accelerometer and gyroscope sensors are used. The accelerometer will detect the movement on the remote device (Thingy) and the gyroscope sensor will detect the angular velocity on the remote device. Both sensors will produce their x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer and a gyroscope, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. I.e., acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
+Accelerometer is used. The accelerometer will detect the movement on the remote device (Thingy). The sensor will produce its x, y, z output and these outputs are transmitted over to the base node using BLE signals. By using an accelerometer, the complete position of the user strapped with the remote device will be known. And by using these positional data, the base node can predict the current action of the user. I.e., acceleration in x, and z without significant changes in y (height) means running/walking, while change in y (height) without changes in x or z would be sitting.  
 
 
 # Algorithms scheme
