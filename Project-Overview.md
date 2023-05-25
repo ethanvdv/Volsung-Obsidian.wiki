@@ -13,7 +13,7 @@ Then after a period of time testing will start. During this time the tester will
 # Key Performance Indicators
 
 1.) Training Data:
-A large amount of training data (10,000 samples) should be collected for a successful project.
+A large amount of training data (1500 samples) should be collected for a successful project.
 
 2.) Classification Time:
 The Classifier should get a good estimate within 5 seconds.
