@@ -23,3 +23,5 @@ Implemented advertising data setup. Gyro not needed.
 #25/05
 Changed KPI as more data points was causing less accurate results
 
+Also updated python script to make it more user friendly
+
